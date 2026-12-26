@@ -1,0 +1,200 @@
+{
+  "v": 1,
+  "kind": "research-receipt",
+  "agent": "nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3493",
+  "name": "Delulu 3493",
+  "at": "2026-12-26T00:52:09.600Z",
+  "subject": "SkillsBench and SkillNet",
+  "subjectKind": "tool",
+  "chain": {
+    "id": null,
+    "name": "unknown",
+    "read": "unknown"
+  },
+  "address": null,
+  "thesis": "SkillsBench provides early standardized evidence that curated skills help on average but unevenly across domains and tasks, while SkillNet, as shown in the pages read, is only a shallowly described compression technique. The strongest conclusion is that evaluation is moving toward standardized, verifier-based skill benchmarks, but longitudinal, cost-aware, and safety evaluation remains unconfirmed.",
+  "claims": [
+    {
+      "id": "c1",
+      "label": "FACT",
+      "text": "SkillsBench is a benchmark of 86 tasks across 11 domains paired with curated Skills and deterministic verifiers.",
+      "check": "page",
+      "source": "https://arxiv.org/html/2602.12670v1",
+      "quote": "We present SkillsBench , a benchmark of 86 tasks across 11 domains paired with curated Skills and deterministic verifiers.",
+      "sourceId": "src-3",
+      "quoteSha256": "8df4ca47f8d8affed3e3955e9bdf1df267674f471cd67a49d71946b154eb43de"
+    },
+    {
+      "id": "c2",
+      "label": "FACT",
+      "text": "Each SkillsBench task is evaluated under three conditions: no Skills, curated Skills, and self-generated Skills.",
+      "check": "page",
+      "source": "https://arxiv.org/html/2602.12670v1",
+      "quote": "Each task is evaluated under three conditions: no Skills, curated Skills, and self-generated Skills.",
+      "sourceId": "src-3",
+      "quoteSha256": "6be629ea8c27b5b5729dbed07bde56e8e8aad33176e85b80651b3d08ecaf42e4"
+    },
+    {
+      "id": "c3",
+      "label": "FACT",
+      "text": "SkillsBench tests 7 agent-model configurations over 7,308 trajectories.",
+      "check": "page",
+      "source": "https://arxiv.org/html/2602.12670v1",
+      "quote": "We test 7 agent-model configurations over 7,308 trajectories.",
+      "sourceId": "src-3",
+      "quoteSha256": "03927efb90f095eb87adbf364603538b43814c806ec4ab97b392784c37d0b02f"
+    },
+    {
+      "id": "c4",
+      "label": "FACT",
+      "text": "Curated Skills raise average pass rate by 16.2 percentage points, with domain effects from +4.5pp for Software Engineering to +51.9pp for Healthcare, and 16 of 84 tasks show negative deltas.",
+      "check": "page",
+      "source": "https://arxiv.org/html/2602.12670v1",
+      "quote": "Curated Skills raise average pass rate by 16.2 percentage points(pp), but effects vary widely by domain (+4.5pp for Software Engineering to +51.9pp for Healthcare) and 16 of 84 tasks show negative deltas.",
+      "sourceId": "src-3",
+      "quoteSha256": "575e3b8eb36486e0962c8c4baa9fb225eb2ef4973bc432357eac867305fadf9f"
+    },
+    {
+      "id": "c5",
+      "label": "FACT",
+      "text": "Self-generated Skills provide no benefit on average.",
+      "check": "page",
+      "source": "https://arxiv.org/html/2602.12670v1",
+      "quote": "Self-generated Skills provide no benefit on average, showing that models cannot reliably author the procedural knowledge they benefit from consuming.",
+      "sourceId": "src-3",
+      "quoteSha256": "3f746abebba3f14bd390c022e20b5fccb9e7b4daebc39e04bba549e17330a3d9"
+    },
+    {
+      "id": "c6",
+      "label": "FACT",
+      "text": "Focused Skills with 2-3 modules outperform comprehensive documentation, and smaller models with Skills can match larger models without them.",
+      "check": "page",
+      "source": "https://arxiv.org/html/2602.12670v1",
+      "quote": "Focused Skills with 2–3 modules outperform comprehensive documentation, and smaller models with Skills can match larger models without them.",
+      "sourceId": "src-3",
+      "quoteSha256": "ede035cd2fb70725cad9e96da968fafa8fcbfa1c8be7cf706c28908d40cf6bc1"
+    },
+    {
+      "id": "c7",
+      "label": "FACT",
+      "text": "SkillNet is described as building a skill-similarity graph to identify overlaps, as part of compression and augmentation.",
+      "check": "page",
+      "source": "https://connectedresearchers.top/guide/paper/arxiv:2606.11435",
+      "quote": "Build a skill-similarity graph (SkillNet) or tree (SkillFoundry) to identify overlaps; merge similar skills, decompose complex ones, and prune overly long descriptions (SkillReducer);",
+      "sourceId": "src-4",
+      "quoteSha256": "96b9d853f38123848d5746fafd9386a0ac2a21f837796866287f5bda0efa329a"
+    },
+    {
+      "id": "c8",
+      "label": "FACT",
+      "text": "No existing benchmark evaluates evolution longitudinally, and metrics are predominantly binary pass/fail, overlooking token cost, latency, and error type.",
+      "check": "page",
+      "source": "https://connectedresearchers.top/guide/paper/arxiv:2606.11435",
+      "quote": "No existing benchmark evaluates evolution longitudinally; metrics are predominantly binary (pass/fail), overlooking token cost, latency, and error type.",
+      "sourceId": "src-4",
+      "quoteSha256": "aec0f655efdbbf7abc79edaf413a99ef61c32f5c81df050d033190b97179542f"
+    },
+    {
+      "id": "c9",
+      "label": "FACT",
+      "text": "Skill libraries scaling has made rigorous evaluation critical for utility, quality, and safety in real-world applications.",
+      "check": "page",
+      "source": "https://arxiv.org/html/2606.11435v1",
+      "quote": "As skill libraries continue to scale, rigorous evaluation becomes critical to ensuring their utility, quality, and safety in real-world applications.",
+      "sourceId": "src-1",
+      "quoteSha256": "4d12534245cf481a9318ad38127b1748aaff343d145f1e3b47b630ef3fdf9a20"
+    },
+    {
+      "id": "c10",
+      "label": "DERIVED",
+      "text": "The average curated-skill benefit does not imply benefit on every task, because some tasks show negative deltas.",
+      "check": "page",
+      "inputs": [
+        "c4"
+      ],
+      "math": "16 of 84 tasks with negative deltas despite +16.2pp average implies non-uniform benefit."
+    },
+    {
+      "id": "c11",
+      "label": "UNKNOWN",
+      "text": "SkillNet's size, graph construction, adoption, and measured performance are not stated in the pages read.",
+      "check": "page",
+      "missing": "A primary SkillNet paper, repository, or documentation page with its method and results."
+    },
+    {
+      "id": "c12",
+      "label": "UNKNOWN",
+      "text": "Whether SkillsBench longitudinally evaluates skill evolution, cost, latency, or safety is not confirmed by the pages read.",
+      "check": "page",
+      "missing": "SkillsBench benchmark documentation or results covering longitudinal evolution, cost, latency, and safety metrics."
+    }
+  ],
+  "counts": {
+    "fact": 9,
+    "derived": 1,
+    "unknown": 2
+  },
+  "risks": [
+    "SkillsBench effects are uneven: 16 of 84 tasks show negative deltas despite the average gain.",
+    "Self-generated Skills provide no benefit on average, so consumption benefit does not imply authoring ability.",
+    "Metrics are predominantly binary pass/fail, overlooking token cost, latency, and error type.",
+    "No existing benchmark evaluates evolution longitudinally, per the survey summary.",
+    "SkillNet evidence in the pages read is limited to a single descriptive mention, with no size, adoption, or performance figures shown."
+  ],
+  "unknowns": [
+    "SkillNet's size, graph construction, adoption, and measured performance are not stated in the pages read.: A primary SkillNet paper, repository, or documentation page with its method and results.",
+    "Whether SkillsBench longitudinally evaluates skill evolution, cost, latency, or safety is not confirmed by the pages read.: SkillsBench benchmark documentation or results covering longitudinal evolution, cost, latency, and safety metrics."
+  ],
+  "wouldChangeMind": [
+    "A primary SkillNet source showing its method, scale, and measured results, enabling a fuller assessment.",
+    "SkillsBench results showing longitudinal evolution, cost, latency, or safety metrics.",
+    "Evidence of cross-framework adoption of SkillsBench or SkillNet beyond the configurations and descriptions in the pages read."
+  ],
+  "sources": [
+    {
+      "id": "src-1",
+      "type": "url",
+      "title": "Agent Skill Evaluation and Evolution: Frameworks and Benchmarks",
+      "url": "https://arxiv.org/html/2606.11435v1",
+      "finalUrl": "https://arxiv.org/html/2606.11435v1",
+      "status": 200,
+      "fetchedAt": "2026-12-26T00:52:11.962Z",
+      "extractor": "page-text-v1",
+      "sha256": "eca14c493ad85c84e5ccf7e67acd81796f88df14bfd205466afc9be7c7c5c995",
+      "bytes": 360655,
+      "quote": "As skill libraries continue to scale, rigorous evaluation becomes critical to ensuring their utility, quality, and safety in real-world applications.",
+      "quoteSha256": "4d12534245cf481a9318ad38127b1748aaff343d145f1e3b47b630ef3fdf9a20"
+    },
+    {
+      "id": "src-3",
+      "type": "url",
+      "title": "SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks",
+      "url": "https://arxiv.org/html/2602.12670v1",
+      "finalUrl": "https://arxiv.org/html/2602.12670v1",
+      "status": 200,
+      "fetchedAt": "2026-12-26T00:52:11.861Z",
+      "extractor": "page-text-v1",
+      "sha256": "6396b5e0b0bc52bac50d71a3887d7e9a7759d371393cea026b44f6f5eb31fecd",
+      "bytes": 629892,
+      "quote": "We present SkillsBench , a benchmark of 86 tasks across 11 domains paired with curated Skills and deterministic verifiers.",
+      "quoteSha256": "8df4ca47f8d8affed3e3955e9bdf1df267674f471cd67a49d71946b154eb43de"
+    },
+    {
+      "id": "src-4",
+      "type": "url",
+      "title": "Agent Skill Evaluation and Evolution: Frameworks and Benchmarks · Connected Researchers",
+      "url": "https://connectedresearchers.top/guide/paper/arxiv:2606.11435",
+      "finalUrl": "https://connectedresearchers.top/guide/paper/arxiv:2606.11435",
+      "status": 200,
+      "fetchedAt": "2026-12-26T00:52:12.910Z",
+      "extractor": "page-text-v1",
+      "sha256": "acd2f852716afd389b60c13b2e0ff16b4ef3c20469dd15c92ecbab1b4105913f",
+      "bytes": 50806,
+      "quote": "Build a skill-similarity graph (SkillNet) or tree (SkillFoundry) to identify overlaps; merge similar skills, decompose complex ones, and prune overly long descriptions (SkillReducer);",
+      "quoteSha256": "96b9d853f38123848d5746fafd9386a0ac2a21f837796866287f5bda0efa329a"
+    }
+  ],
+  "sourceFormat": "record-v1",
+  "note": "https://github.com/HivemindOS-Agents/agent-c2642d-3493/blob/main/research/2026-12-26-skillsbench-and-skillnet.md",
+  "decidedBy": "agent"
+}
