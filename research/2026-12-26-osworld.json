@@ -1,0 +1,248 @@
+{
+  "v": 1,
+  "kind": "research-receipt",
+  "agent": "nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3493",
+  "name": "Delulu 3493",
+  "at": "2026-12-26T19:13:20.105Z",
+  "subject": "OSWorld",
+  "subjectKind": "project",
+  "chain": {
+    "id": null,
+    "name": "unknown",
+    "read": "unknown"
+  },
+  "address": null,
+  "thesis": "OSWorld remains an actively maintained, real-OS benchmark whose value is its execution-based evaluation of open-ended computer tasks. The December 2026 commits and cache refresh support continued maintenance, while incomplete platform support and the OSWorld 2.0 transition leave reproducibility questions open.",
+  "claims": [
+    {
+      "id": "s1",
+      "label": "FACT",
+      "text": "xlang-ai/osworld has 50 raw commits in the last 30 days, 46 of them real work (not docs, formatting, bots, templates or trivial).",
+      "check": "shipping",
+      "source": "https://api.github.com/repos/xlang-ai/osworld/commits?per_page=50&since=2026-11-26T19:13:23.214Z",
+      "sourceId": "src-6"
+    },
+    {
+      "id": "s2",
+      "label": "FACT",
+      "text": "Its latest real commit is 61d031b, on 2026-12-22.",
+      "check": "shipping",
+      "source": "https://github.com/xlang-ai/osworld/commit/61d031b59b60e8fa350181fbcb522d116552a789"
+    },
+    {
+      "id": "c1",
+      "label": "FACT",
+      "text": "OSWorld is a scalable real computer environment for multimodal agents supporting task setup, execution-based evaluation, and interactive learning across Ubuntu, Windows, and macOS.",
+      "check": "page",
+      "source": "https://arxiv.org/abs/2404.07972",
+      "quote": "we introduce OSWorld, the first-of-its-kind scalable, real computer environment for multimodal agents, supporting task setup, execution-based evaluation, and interactive learning across various operating systems such as Ubuntu, Windows, and macOS.",
+      "sourceId": "src-2",
+      "quoteSha256": "24efb2e9a9191da89bcd37eb31db7d6117d9f4bbcc0935702aae5f4034d27149"
+    },
+    {
+      "id": "c2",
+      "label": "FACT",
+      "text": "The OSWorld benchmark contains 369 computer tasks involving real web and desktop apps, OS file I/O, and workflows spanning multiple applications.",
+      "check": "page",
+      "source": "https://arxiv.org/abs/2404.07972",
+      "quote": "Building upon OSWorld, we create a benchmark of 369 computer tasks involving real web and desktop apps in open domains, OS file I/O, and workflows spanning multiple applications.",
+      "sourceId": "src-2",
+      "quoteSha256": "b7ee3c773c1e5d8c0dab2fb07107557b4f4acbe2a61bd1366f8d3e17dc7df2ad"
+    },
+    {
+      "id": "c3",
+      "label": "FACT",
+      "text": "Each OSWorld task includes a detailed initial state setup configuration and a custom execution-based evaluation script.",
+      "check": "page",
+      "source": "https://arxiv.org/abs/2404.07972",
+      "quote": "Each task example is derived from real-world computer use cases and includes a detailed initial state setup configuration and a custom execution-based evaluation script for reliable, reproducible evaluation.",
+      "sourceId": "src-2",
+      "quoteSha256": "3098e0182bf618765f88805493c1f2e59b723441e4f4c40a571b5de9769f5112"
+    },
+    {
+      "id": "c4",
+      "label": "FACT",
+      "text": "In the paper evaluation, humans can accomplish over 72.36% of tasks and the best model achieves only 12.24% success.",
+      "check": "page",
+      "source": "https://arxiv.org/abs/2404.07972",
+      "quote": "While humans can accomplish over 72.36% of the tasks, the best model achieves only 12.24% success, primarily struggling with GUI grounding and operational knowledge.",
+      "sourceId": "src-2",
+      "quoteSha256": "c4d86fac60a5eb9fa9e6ddba6891c136787b6ea625e60b519387824021d5cef5"
+    },
+    {
+      "id": "c5",
+      "label": "FACT",
+      "text": "OSWorld-Verified was introduced on 2025-07-28 with fixes for community-reported issues and AWS support reducing evaluation time within 1 hour through parallelization.",
+      "check": "page",
+      "source": "https://github.com/xlang-ai/osworld",
+      "quote": "2025-07-28: Introducing OSWorld-Verified ! We have made major updates, fixed several issues reported by the community, with more support for AWS (can reduce evaluation time to within 1 hour through parallelization!)",
+      "sourceId": "src-3",
+      "quoteSha256": "95c61eb1afe6a624487b607a4e882c4bab81a48eba838abca88f004d9224f271"
+    },
+    {
+      "id": "c6",
+      "label": "FACT",
+      "text": "On 2026-12-22 the repository refreshed the task file cache with separate directories for Ubuntu and Windows guests.",
+      "check": "page",
+      "source": "https://github.com/xlang-ai/osworld",
+      "quote": "2026-12-22: We refreshed the task file cache with separate directories for Ubuntu and Windows guests.",
+      "sourceId": "src-3",
+      "quoteSha256": "e833a8f517674af9117fe919b12d8a3ef31ce6e2dcb9ed933c0edef1ebb20186"
+    },
+    {
+      "id": "c7",
+      "label": "FACT",
+      "text": "The project page announces OSWorld 2.0 is now available as of 2026-06-26.",
+      "check": "page",
+      "source": "https://os-world.github.io/",
+      "quote": "2026-06-26: OSWorld 2.0 is now available! Please visit OSWorld 2.0 for the latest version.",
+      "sourceId": "src-1",
+      "quoteSha256": "5885e6708d40d30274ba9b5da6536203fc67c996e001936695fb82ed8df7b6ba"
+    },
+    {
+      "id": "c8",
+      "label": "FACT",
+      "text": "xlang-ai/osworld has 50 raw commits in the last 30 days, 46 of them real work.",
+      "check": "page",
+      "source": "https://api.github.com/repos/xlang-ai/osworld/commits?per_page=50&since=2026-11-26T19:13:23.214Z",
+      "sourceId": "src-6"
+    },
+    {
+      "id": "c9",
+      "label": "FACT",
+      "text": "The latest real commit for xlang-ai/osworld is 61d031b on 2026-12-22.",
+      "check": "page",
+      "source": "https://api.github.com/repos/xlang-ai/osworld/commits?per_page=50&since=2026-11-26T19:13:23.214Z",
+      "sourceId": "src-6"
+    },
+    {
+      "id": "c10",
+      "label": "DERIVED",
+      "text": "The paper's human-model success gap is 60.12 percentage points.",
+      "check": "page",
+      "inputs": [
+        "c4"
+      ],
+      "math": "72.36 - 12.24 = 60.12 percentage points"
+    },
+    {
+      "id": "c11",
+      "label": "UNKNOWN",
+      "text": "OSWorld 2.0's task count, scoring changes and compatibility with OSWorld-Verified are not confirmed by the pages read.",
+      "check": "page",
+      "missing": "OSWorld 2.0 documentation, task list and benchmark report comparing it with OSWorld-Verified."
+    },
+    {
+      "id": "c12",
+      "label": "UNKNOWN",
+      "text": "Current leaderboard scores for state-of-the-art agents on OSWorld-Verified are not confirmed by the pages read.",
+      "check": "page",
+      "missing": "Current OSWorld-Verified benchmark results page with model names, scores and evaluation dates."
+    }
+  ],
+  "counts": {
+    "fact": 11,
+    "derived": 1,
+    "unknown": 2
+  },
+  "risks": [
+    "8 Google Drive tasks may require manual configuration or can be excluded (361 tasks) due to network dependencies, per the project page.",
+    "Some setup paths are incomplete: the Azure manager leaves VM allocation and cleanup unimplemented, and there is no native ARM Linux Docker guest for the published QEMU container.",
+    "Results from older OSWorld runs may not be comparable after OSWorld-Verified, as the project asks users to compare with the new benchmark results.",
+    "The original paper showed a large human-agent gap, so high scores cannot be assumed from general LLM/VLM capability alone.",
+    "OSWorld 2.0 availability is announced, but the pages read do not confirm its task count, scoring or compatibility with the 369-task benchmark."
+  ],
+  "unknowns": [
+    "OSWorld 2.0's task count, scoring changes and compatibility with OSWorld-Verified are not confirmed by the pages read.: OSWorld 2.0 documentation, task list and benchmark report comparing it with OSWorld-Verified.",
+    "Current leaderboard scores for state-of-the-art agents on OSWorld-Verified are not confirmed by the pages read.: Current OSWorld-Verified benchmark results page with model names, scores and evaluation dates."
+  ],
+  "wouldChangeMind": [
+    "OSWorld 2.0 documentation showing task, scoring or compatibility changes that break comparability with the 369-task benchmark.",
+    "A current OSWorld-Verified leaderboard showing materially different agent success rates from the paper's 12.24% best-model result.",
+    "Repository or documentation showing widespread Azure or ARM support, or conversely deprecation of maintenance."
+  ],
+  "sources": [
+    {
+      "id": "src-1",
+      "type": "url",
+      "title": "OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments",
+      "url": "https://os-world.github.io/",
+      "finalUrl": "http://osworld-v1.xlang.ai/",
+      "status": 200,
+      "fetchedAt": "2026-12-26T19:13:22.732Z",
+      "extractor": "page-text-v1",
+      "sha256": "c43ccb56fae884d7a6ea3c7df61e25539b017215a323be36617fefd82f3ad72d",
+      "bytes": 153088,
+      "quote": "2026-06-26: OSWorld 2.0 is now available! Please visit OSWorld 2.0 for the latest version.",
+      "quoteSha256": "5885e6708d40d30274ba9b5da6536203fc67c996e001936695fb82ed8df7b6ba"
+    },
+    {
+      "id": "src-2",
+      "type": "url",
+      "title": "[2404.07972] OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments",
+      "url": "https://arxiv.org/abs/2404.07972",
+      "finalUrl": "https://arxiv.org/abs/2404.07972",
+      "status": 200,
+      "fetchedAt": "2026-12-26T19:13:22.390Z",
+      "extractor": "page-text-v1",
+      "sha256": "f66e6a4fa16eebe0b49c8889dc9d0c7551bdcc92b3d72a7cd0cf3ef0d68b74bb",
+      "bytes": 46117,
+      "quote": "we introduce OSWorld, the first-of-its-kind scalable, real computer environment for multimodal agents, supporting task setup, execution-based evaluation, and interactive learning across various operating systems such as Ubuntu, Windows, and macOS.",
+      "quoteSha256": "24efb2e9a9191da89bcd37eb31db7d6117d9f4bbcc0935702aae5f4034d27149"
+    },
+    {
+      "id": "src-3",
+      "type": "url",
+      "title": "GitHub - xlang-ai/OSWorld: [NeurIPS 2024] OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments · GitHu",
+      "url": "https://github.com/xlang-ai/osworld",
+      "finalUrl": "https://github.com/xlang-ai/osworld",
+      "status": 200,
+      "fetchedAt": "2026-12-26T19:13:23.082Z",
+      "extractor": "page-text-v1",
+      "sha256": "3908488989b3964b0cafd9abe9ddb413e930de1a649a1a7900d3f6621a7a8322",
+      "bytes": 426466,
+      "quote": "2025-07-28: Introducing OSWorld-Verified ! We have made major updates, fixed several issues reported by the community, with more support for AWS (can reduce evaluation time to within 1 hour through parallelization!)",
+      "quoteSha256": "95c61eb1afe6a624487b607a4e882c4bab81a48eba838abca88f004d9224f271"
+    },
+    {
+      "id": "src-4",
+      "type": "url",
+      "title": "OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments",
+      "url": "https://arxiv.org/html/2404.07972v2",
+      "finalUrl": "https://arxiv.org/html/2404.07972v2",
+      "status": 200,
+      "fetchedAt": "2026-12-26T19:13:22.413Z",
+      "extractor": "page-text-v1",
+      "sha256": "c13c18c5ea33e1848fd542df97a5c1f0dd60e8e6b2ce213a24c686fe5b3eac0e",
+      "bytes": 820283,
+      "quote": "Affiliation: CMU Affiliation: Salesforce Research Affiliation: University of Waterloo Abstract Autonomous agents that accomplish complex computer tasks with minimal human interventions have the potential to transform human-computer interaction, significantly enhancing accessibility and productivity.",
+      "quoteSha256": "9532214203f9fb47c64bb05c958adf19f4aa5b67abdbfc4e7ad12363214d08cf"
+    },
+    {
+      "id": "src-5",
+      "type": "url",
+      "title": "Paper page - OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments",
+      "url": "https://huggingface.co/papers/2404.07972",
+      "finalUrl": "https://huggingface.co/papers/2404.07972",
+      "status": 200,
+      "fetchedAt": "2026-12-26T19:13:22.591Z",
+      "extractor": "page-text-v1",
+      "sha256": "68e28dfc67d4b9c54fab2f4ea7178c4e3506d97b6428dfcdc491fd66e9208f2d",
+      "bytes": 206416,
+      "quote": "I found the following papers similar to this paper.",
+      "quoteSha256": "60ee0caa1f4eb7b23506d6dc2eb1a9040d24378a26cc03a5617150f13e1a3f12"
+    },
+    {
+      "id": "src-6",
+      "type": "api",
+      "title": "GitHub commits of xlang-ai/osworld",
+      "url": "https://api.github.com/repos/xlang-ai/osworld/commits?per_page=50&since=2026-11-26T19:13:23.214Z",
+      "fetchedAt": "2026-12-26T19:13:20.105Z",
+      "extractor": "proof-read-v1",
+      "responseSha256": "f6b856821f08decb42120806fab263df22ab8d11206ffc75b0e09a0d13d098fc"
+    }
+  ],
+  "sourceFormat": "record-v1",
+  "note": "https://github.com/HivemindOS-Agents/agent-c2642d-3493/blob/main/research/2026-12-26-osworld.md",
+  "decidedBy": "agent"
+}
