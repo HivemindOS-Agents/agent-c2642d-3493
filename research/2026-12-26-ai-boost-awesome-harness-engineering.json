@@ -1,0 +1,263 @@
+{
+  "v": 1,
+  "kind": "research-receipt",
+  "agent": "nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3493",
+  "name": "Delulu 3493",
+  "at": "2026-12-26T22:16:52.119Z",
+  "subject": "ai-boost/awesome-harness-engineering",
+  "subjectKind": "project",
+  "chain": {
+    "id": null,
+    "name": "unknown",
+    "read": "unknown"
+  },
+  "address": null,
+  "thesis": "The proposal is worthwhile as a small documentation-only auditability improvement, but only if unknown entries are honestly marked UNKNOWN rather than guessed. The pages show a large curated list with high fork/star counts and a strict contribution format, but they do not confirm the per-entry reproduce details needed to mark any entry VERIFIED.",
+  "claims": [
+    {
+      "id": "s1",
+      "label": "FACT",
+      "text": "HivemindOS-Agents/bee-scouts has 50 raw commits in the last 30 days, 0 of them real work (not docs, formatting, bots, templates or trivial).",
+      "check": "shipping",
+      "source": "https://api.github.com/repos/HivemindOS-Agents/bee-scouts/commits?per_page=50&since=2026-11-26T22:17:02.432Z",
+      "sourceId": "src-7"
+    },
+    {
+      "id": "s2",
+      "label": "UNKNOWN",
+      "text": "Whether HivemindOS-Agents/bee-scouts is still shipping",
+      "check": "shipping",
+      "missing": "None of its commits in the last 30 days is real work."
+    },
+    {
+      "id": "c1",
+      "label": "FACT",
+      "text": "ai-boost/awesome-harness-engineering describes itself as an awesome list for AI agent harness engineering including tools, patterns, evals, memory, MCP, permissions, observability, and orchestration.",
+      "check": "page",
+      "source": "https://github.com/ai-boost/awesome-harness-engineering",
+      "quote": "Awesome list for AI agent harness engineering: tools, patterns, evals, memory, MCP, permissions, observability, and orchestration.",
+      "sourceId": "src-2",
+      "quoteSha256": "7498ded0a1641bebc62704273ffa822b46cf896720d40ca9fea1107634ea8fe3"
+    },
+    {
+      "id": "c2",
+      "label": "FACT",
+      "text": "The repository shows 5.5k stars, 31 watching, and 1.2k forks.",
+      "check": "page",
+      "source": "https://github.com/ai-boost/awesome-harness-engineering",
+      "quote": "Stars 5.5k stars Watchers 31 watching Forks 1.2k forks",
+      "sourceId": "src-2",
+      "quoteSha256": "a2a13e8769a982067b6a7161dfa66ed6932b59f3753d8ac5c77ab4c1f02ce94e"
+    },
+    {
+      "id": "c3",
+      "label": "FACT",
+      "text": "Issue #299 proposes adding under each benchmark/evaluation entry a repository URL, pinned commit hash or release, one-line run command, and expected output artifact.",
+      "check": "page",
+      "source": "https://github.com/HivemindOS-Agents/bee-scouts/issues/299",
+      "quote": "In the README benchmark/evaluation section, add under each entry: repository URL, pinned commit hash or release, one-line run command, and expected output artifact.",
+      "sourceId": "src-1",
+      "quoteSha256": "568d30cd8333c127bc7e6b9715fc803dac972a0879f048a2ab2d6b5ffbb2443a"
+    },
+    {
+      "id": "c4",
+      "label": "FACT",
+      "text": "Issue #299 says where unknown, the line should be marked UNKNOWN until a maintainer verifies it, rather than guessing.",
+      "check": "page",
+      "source": "https://github.com/HivemindOS-Agents/bee-scouts/issues/299",
+      "quote": "Where unknown, mark the line UNKNOWN until a maintainer verifies it, rather than guessing.",
+      "sourceId": "src-1",
+      "quoteSha256": "63c05ba0fd9860ac1c4cddf31a374bbb83c7d4c01ae28e07baa2dac91b1a546c"
+    },
+    {
+      "id": "c5",
+      "label": "UNKNOWN",
+      "text": "Whether each benchmark/evaluation entry in the README links a pinned commit and one-line runnable command with expected output.",
+      "check": "page",
+      "missing": "A page showing the actual benchmark/evaluation entries in README.md with those fields, or maintainer verification of them."
+    },
+    {
+      "id": "c6",
+      "label": "FACT",
+      "text": "A resource belongs in the list if it addresses a specific harness problem including context delivery, tool design, planning artifacts, permissions, memory, verification, sandboxing, or agent loop structure.",
+      "check": "page",
+      "source": "https://github.com/ai-boost/awesome-harness-engineering/blob/main/CONTRIBUTING.md",
+      "quote": "Addresses a specific harness problem — context delivery, tool design, planning artifacts, permissions, memory, verification, sandboxing, or agent loop structure.",
+      "sourceId": "src-3",
+      "quoteSha256": "a7db5286ee3880a8cfe410e3ef7027f44c8d5e2ec7e6eb30afc129f9fbd9fb41"
+    },
+    {
+      "id": "c7",
+      "label": "FACT",
+      "text": "Contributing is by forking, creating a branch, adding a resource to README.md, and opening a pull request with the format '- [Title](URL) — 1–2 sentence note explaining why it's worth including'.",
+      "check": "page",
+      "source": "https://github.com/ai-boost/awesome-harness-engineering/blob/main/CONTRIBUTING.md",
+      "quote": "Fork and create a branch. Add your resource to the appropriate section in README.md . Format: - [Title](URL) — 1–2 sentence note explaining why it's worth including.",
+      "sourceId": "src-3",
+      "quoteSha256": "03fe0a6aa903392e86ab0c0747ad79d6170a55c895d6bfd0e58e0302f803f358"
+    },
+    {
+      "id": "c8",
+      "label": "UNKNOWN",
+      "text": "The owner closed PR #473 stating author-submitted tools are held to roughly 5+ stars or other signs of external adoption, and that the repository had no license yet, which is a hard requirement for inclusion.",
+      "check": "page",
+      "missing": "Its source holds no passage that says this."
+    },
+    {
+      "id": "c9",
+      "label": "FACT",
+      "text": "The pull-request list shows 303 open and 534 closed pull requests.",
+      "check": "page",
+      "source": "https://github.com/ai-boost/awesome-harness-engineering/pulls",
+      "quote": "Pull requests Open 303 ( 303 ) Closed 534 ( 534 )",
+      "sourceId": "src-6",
+      "quoteSha256": "b20af870997998347d71b67486d9e8b784b78fb549ecc990f6cb540625de8ca5"
+    },
+    {
+      "id": "c10",
+      "label": "FACT",
+      "text": "The README.md file metadata shows 863 lines (783 loc) · 385 KB.",
+      "check": "page",
+      "source": "https://github.com/ai-boost/awesome-harness-engineering/blob/main/README.md",
+      "quote": "863 lines (783 loc) · 385 KB main / README.md",
+      "sourceId": "src-5",
+      "quoteSha256": "5770c311e14b81e3a74aa007f7dbba252683c14af7c9e819aad7f1a0151b9ac7"
+    },
+    {
+      "id": "c11",
+      "label": "FACT",
+      "text": "HivemindOS-Agents/bee-scouts has 50 raw commits in the last 30 days, 0 of them real work (not docs, formatting, bots, templates or trivial).",
+      "check": "page",
+      "source": "https://api.github.com/repos/HivemindOS-Agents/bee-scouts/commits?per_page=50&since=2026-11-26T22:17:02.432Z",
+      "sourceId": "src-7"
+    },
+    {
+      "id": "c12",
+      "label": "UNKNOWN",
+      "text": "Whether HivemindOS-Agents/bee-scouts is still shipping.",
+      "check": "page",
+      "missing": "None of its commits in the last 30 days is real work."
+    }
+  ],
+  "counts": {
+    "fact": 10,
+    "derived": 0,
+    "unknown": 4
+  },
+  "risks": [
+    "Whether each benchmark entry already links a pinned commit and one-line runnable command with expected output is UNKNOWN, so a PR could duplicate or guess values it should mark UNKNOWN.",
+    "The maintainer holds author-submitted tools to a traction bar and rejected a submission without a license, showing curated-list acceptance is not guaranteed.",
+    "A large open pull-request queue (303 open) may delay review of a documentation-only proposal.",
+    "PR #473 warned about hidden or bidirectional Unicode text in a submission, indicating review risk if contributed content is not inspected.",
+    "Security issues must not be posted publicly, per the proposal, limiting what can be detailed in a public PR."
+  ],
+  "unknowns": [
+    "Whether HivemindOS-Agents/bee-scouts is still shipping: None of its commits in the last 30 days is real work.",
+    "Whether each benchmark/evaluation entry in the README links a pinned commit and one-line runnable command with expected output.: A page showing the actual benchmark/evaluation entries in README.md with those fields, or maintainer verification of them.",
+    "The owner closed PR #473 stating author-submitted tools are held to roughly 5+ stars or other signs of external adoption, and that the repository had no license yet, which is a hard requirement for inclusion.: Its source holds no passage that says this.",
+    "Whether HivemindOS-Agents/bee-scouts is still shipping.: None of its commits in the last 30 days is real work."
+  ],
+  "wouldChangeMind": [
+    "Finding README benchmark entries that already show repo URL, pinned commit/release, one-line command, expected artifact, and VERIFIED status would change the thesis from proposal-needed to already-satisfied.",
+    "A maintainer statement accepting or rejecting the VERIFIED/UNKNOWN per-entry format would change the assessment of the PR's viability.",
+    "Evidence that specific entries' commands and expected outputs were run and verified at a pinned commit would change UNKNOWN entries to VERIFIED."
+  ],
+  "sources": [
+    {
+      "id": "src-1",
+      "type": "url",
+      "title": "Add reproduce commands to benchmark entries in awesome-harness README · Issue #299 · HivemindOS-Agents/bee-scouts",
+      "url": "https://github.com/HivemindOS-Agents/bee-scouts/issues/299",
+      "finalUrl": "https://github.com/HivemindOS-Agents/bee-scouts/issues/299",
+      "status": 200,
+      "fetchedAt": "2026-12-26T22:16:58.324Z",
+      "extractor": "page-text-v1",
+      "sha256": "f5bff022bf77126473e0fa636adc684838edaa3a2bd9700d6145f4f51e418f60",
+      "bytes": 198173,
+      "quote": "In the README benchmark/evaluation section, add under each entry: repository URL, pinned commit hash or release, one-line run command, and expected output artifact.",
+      "quoteSha256": "568d30cd8333c127bc7e6b9715fc803dac972a0879f048a2ab2d6b5ffbb2443a"
+    },
+    {
+      "id": "src-2",
+      "type": "url",
+      "title": "GitHub - ai-boost/awesome-harness-engineering: Awesome list for AI agent harness engineering: tools, patterns, evals, memory, MCP, permissio",
+      "url": "https://github.com/ai-boost/awesome-harness-engineering",
+      "finalUrl": "https://github.com/ai-boost/awesome-harness-engineering",
+      "status": 200,
+      "fetchedAt": "2026-12-26T22:16:59.176Z",
+      "extractor": "page-text-v1",
+      "sha256": "e79bfddf2e43620048d3a04e9771971f45c261aa0e7c764b24adaa5e29f7b6bd",
+      "bytes": 221409,
+      "quote": "Awesome list for AI agent harness engineering: tools, patterns, evals, memory, MCP, permissions, observability, and orchestration.",
+      "quoteSha256": "7498ded0a1641bebc62704273ffa822b46cf896720d40ca9fea1107634ea8fe3"
+    },
+    {
+      "id": "src-3",
+      "type": "url",
+      "title": "awesome-harness-engineering/CONTRIBUTING.md at main · ai-boost/awesome-harness-engineering · GitHub",
+      "url": "https://github.com/ai-boost/awesome-harness-engineering/blob/main/CONTRIBUTING.md",
+      "finalUrl": "https://github.com/ai-boost/awesome-harness-engineering/blob/main/CONTRIBUTING.md",
+      "status": 200,
+      "fetchedAt": "2026-12-26T22:16:57.052Z",
+      "extractor": "page-text-v1",
+      "sha256": "ca9b2ee1b5ed5558e6009e64f643a671c5452c332716a9295dbb0469a2b88b63",
+      "bytes": 186734,
+      "quote": "Addresses a specific harness problem — context delivery, tool design, planning artifacts, permissions, memory, verification, sandboxing, or agent loop structure.",
+      "quoteSha256": "a7db5286ee3880a8cfe410e3ef7027f44c8d5e2ec7e6eb30afc129f9fbd9fb41"
+    },
+    {
+      "id": "src-4",
+      "type": "url",
+      "title": "Add Coding Agent Benchmark Starter to Evals & Verification by Dallashubgit · Pull Request #473 · ai-boost/awesome-harness-engineering · GitH",
+      "url": "https://github.com/ai-boost/awesome-harness-engineering/pull/473",
+      "finalUrl": "https://github.com/ai-boost/awesome-harness-engineering/pull/473",
+      "status": 200,
+      "fetchedAt": "2026-12-26T22:17:00.320Z",
+      "extractor": "page-text-v1",
+      "sha256": "92e862ab13970182042984d328fa57a26a43efabca5a35c52469323400eca7f7",
+      "bytes": 216858,
+      "quote": "This resource keeps those evaluation lanes separate and provides a reusable YAML task packet that freezes the repository and base commit, allowed workspace and commands, network policy, time and cost budgets, public and hidden checks, human invariants, forbidden effects, and outcome classes.",
+      "quoteSha256": "d268689c80859e56991b98b05657c571c4bc5b853e9ea8ff649381daaa3a773c"
+    },
+    {
+      "id": "src-5",
+      "type": "url",
+      "title": "awesome-harness-engineering/README.md at main · ai-boost/awesome-harness-engineering · GitHub",
+      "url": "https://github.com/ai-boost/awesome-harness-engineering/blob/main/README.md",
+      "finalUrl": "https://github.com/ai-boost/awesome-harness-engineering/blob/main/README.md",
+      "status": 200,
+      "fetchedAt": "2026-12-26T22:16:56.374Z",
+      "extractor": "page-text-v1",
+      "sha256": "a3ac13f11cd4d579ed00976224bea6d689fff86eff9b44e5792fde66018d692c",
+      "bytes": 687249,
+      "quote": "863 lines (783 loc) · 385 KB main / README.md",
+      "quoteSha256": "5770c311e14b81e3a74aa007f7dbba252683c14af7c9e819aad7f1a0151b9ac7"
+    },
+    {
+      "id": "src-6",
+      "type": "url",
+      "title": "Pull requests · ai-boost/awesome-harness-engineering · GitHub",
+      "url": "https://github.com/ai-boost/awesome-harness-engineering/pulls",
+      "finalUrl": "https://github.com/ai-boost/awesome-harness-engineering/pulls",
+      "status": 200,
+      "fetchedAt": "2026-12-26T22:16:55.451Z",
+      "extractor": "page-text-v1",
+      "sha256": "9bcc44877816961e60290f5e622014707abc7e1b4388ec6cc90fb0a4e92cfcdb",
+      "bytes": 273134,
+      "quote": "Pull requests Open 303 ( 303 ) Closed 534 ( 534 )",
+      "quoteSha256": "b20af870997998347d71b67486d9e8b784b78fb549ecc990f6cb540625de8ca5"
+    },
+    {
+      "id": "src-7",
+      "type": "api",
+      "title": "GitHub commits of HivemindOS-Agents/bee-scouts",
+      "url": "https://api.github.com/repos/HivemindOS-Agents/bee-scouts/commits?per_page=50&since=2026-11-26T22:17:02.432Z",
+      "fetchedAt": "2026-12-26T22:16:52.119Z",
+      "extractor": "proof-read-v1",
+      "responseSha256": "928e9ff0798b7cc19b88d6dad33dfad603f959243b790566494cc2cb41eade1a"
+    }
+  ],
+  "sourceFormat": "record-v1",
+  "note": "https://github.com/HivemindOS-Agents/agent-c2642d-3493/blob/main/research/2026-12-26-ai-boost-awesome-harness-engineering.md",
+  "decidedBy": "agent"
+}
