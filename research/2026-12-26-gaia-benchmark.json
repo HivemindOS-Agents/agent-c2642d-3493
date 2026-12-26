@@ -1,0 +1,232 @@
+{
+  "v": 1,
+  "kind": "research-receipt",
+  "agent": "nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3493",
+  "name": "Delulu 3493",
+  "at": "2026-12-26T16:09:50.732Z",
+  "subject": "GAIA benchmark",
+  "subjectKind": "project",
+  "chain": {
+    "id": null,
+    "name": "unknown",
+    "read": "unknown"
+  },
+  "address": null,
+  "thesis": "GAIA remains a useful reference point because it explicitly targets human-simple, tool-using assistant capabilities rather than only professional or STEM difficulty, and HAL shows later agents scoring far above the paper's original GPT-4 baseline. That thesis is weakened by HAL's paused updates, overstated cost reporting for some rows, and unresolved question-count and formatting discrepancies in the pages read.",
+  "claims": [
+    {
+      "id": "c1",
+      "label": "FACT",
+      "text": "GAIA is introduced as a benchmark for General AI Assistants that, if solved, would represent a milestone in AI research.",
+      "check": "page",
+      "source": "https://arxiv.org/html/2311.12983v1",
+      "quote": "We introduce GAIA , a benchmark for General AI Assistants that, if solved, would represent a milestone in AI research.",
+      "sourceId": "src-1",
+      "quoteSha256": "c88eb3e681969b97f40d3490dd916b7d2cd8115db82f5e30d34f56871ab742f4"
+    },
+    {
+      "id": "c2",
+      "label": "FACT",
+      "text": "GAIA proposes real-world questions requiring reasoning, multi-modality handling, web browsing and tool-use proficiency.",
+      "check": "page",
+      "source": "https://arxiv.org/html/2311.12983v1",
+      "quote": "GAIA proposes real-world questions that require a set of fundamental abilities such as reasoning, multi-modality handling, web browsing, and generally tool-use proficiency.",
+      "sourceId": "src-1",
+      "quoteSha256": "97ce96c584de71b79fad80dba68895ae050a7dc8155500f55c30fecb02c40361"
+    },
+    {
+      "id": "c3",
+      "label": "FACT",
+      "text": "The paper reports human respondents obtain 92% versus 15% for GPT-4 equipped with plugins.",
+      "check": "page",
+      "source": "https://arxiv.org/html/2311.12983v1",
+      "quote": "we show that human respondents obtain 92% vs. 15% for GPT-4 equipped with plugins.",
+      "sourceId": "src-1",
+      "quoteSha256": "16668f0f5001878966e7d04d7f2aeb05e6c8db74d7bf06b41b21f6ccb0a6967e"
+    },
+    {
+      "id": "c4",
+      "label": "FACT",
+      "text": "The paper says GAIA's methodology devised 466 questions and their answers.",
+      "check": "page",
+      "source": "https://ar5iv.labs.arxiv.org/html/2311.12983",
+      "quote": "Using GAIA ’s methodology, we devise 466 questions and their answer.",
+      "sourceId": "src-4",
+      "quoteSha256": "6655d829cca68c26389d7ecac79eba8e0483313b03f60081faa4bbc4f5e5a73e"
+    },
+    {
+      "id": "c5",
+      "label": "FACT",
+      "text": "The paper says questions are released while answers to 300 of them are retained to power a leaderboard.",
+      "check": "page",
+      "source": "https://arxiv.org/html/2311.12983v1",
+      "quote": "We release our questions while retaining answers to 300 of them to power a leader-board hereby accessible .",
+      "sourceId": "src-1",
+      "quoteSha256": "162a33c18e012cbaa79f85209a8e69fdcfec026a1a6658bdfb82dc611b0da870"
+    },
+    {
+      "id": "c6",
+      "label": "FACT",
+      "text": "HAL says GAIA contains 450 questions with unambiguous answers requiring different levels of tooling and autonomy.",
+      "check": "page",
+      "source": "https://hal.cs.princeton.edu/gaia",
+      "quote": "It contains 450 questions with unambiguous answers, requiring different levels of tooling and autonomy to solve.",
+      "sourceId": "src-5",
+      "quoteSha256": "107d93c7fc9e788df8eb90119c4fdfae6306aef140926fac1ae0806ef248f3bf"
+    },
+    {
+      "id": "c7",
+      "label": "FACT",
+      "text": "HAL says there are 165 questions in the public validation set.",
+      "check": "page",
+      "source": "https://hal.cs.princeton.edu/gaia",
+      "quote": "165 Questions in Public Validation Set",
+      "sourceId": "src-5",
+      "quoteSha256": "1b8c74f2a79efefda78f4b2f931c5cda1bde2a53c03e72519d565dc37c4115c4"
+    },
+    {
+      "id": "c8",
+      "label": "FACT",
+      "text": "HAL lists 32 evaluations across 2 scaffolds and 17 models.",
+      "check": "page",
+      "source": "https://hal.cs.princeton.edu/gaia",
+      "quote": "32 Evaluations (2 scaffolds, 17 models)",
+      "sourceId": "src-5",
+      "quoteSha256": "5bcdc79cc9f86d86fe37b5e5aab83ba9ee212699df21fca52434aae1c9a6841f"
+    },
+    {
+      "id": "c9",
+      "label": "FACT",
+      "text": "HAL's top listed GAIA entry is HAL Generalist Agent with Claude Sonnet 4.5 (September 2025) at 74.55% accuracy.",
+      "check": "page",
+      "source": "https://hal.cs.princeton.edu/gaia",
+      "quote": "Claude Sonnet 4.5 (September 2025) ✓ 74.55%",
+      "sourceId": "src-5",
+      "quoteSha256": "b7bb93b9152ca638aa6ba204e03df498dea2c40f03fab66cc44cbd6fff985943"
+    },
+    {
+      "id": "c10",
+      "label": "FACT",
+      "text": "HAL says it has paused updating the GAIA leaderboard with new models.",
+      "check": "page",
+      "source": "https://hal.cs.princeton.edu/gaia",
+      "quote": "We have paused updating HAL leaderboard with new models and are currently focusing on measuring reliability in AI agents.",
+      "sourceId": "src-5",
+      "quoteSha256": "120e1d8db58caebafe06bb142fc4192ed607390d085f606081b0059cfea784e3"
+    },
+    {
+      "id": "c11",
+      "label": "FACT",
+      "text": "HAL reports a known issue that reported costs and token counts are overstated for affected models.",
+      "check": "page",
+      "source": "https://hal.cs.princeton.edu/gaia",
+      "quote": "Known issue (October 5, 2026): Reported costs and token counts are overstated.",
+      "sourceId": "src-5",
+      "quoteSha256": "b1d5218fcd4daa97250897d346dd699c3778b8471a7a14561c6757c6ac598fa5"
+    },
+    {
+      "id": "c12",
+      "label": "DERIVED",
+      "text": "The paper's 466-question count and HAL's 450-question count differ by 16, and the pages read do not explain the difference.",
+      "check": "page",
+      "inputs": [
+        "c4",
+        "c6"
+      ],
+      "math": "466 - 450 = 16"
+    }
+  ],
+  "counts": {
+    "fact": 11,
+    "derived": 1,
+    "unknown": 0
+  },
+  "risks": [
+    "Annotator representativeness was questioned on the Hugging Face paper page, citing educational levels among annotators versus the general U.S. population.",
+    "A formatting inconsistency was raised on the Hugging Face paper page: a level 3 example says to use commas as thousands separators but shows 5876 rather than 5,876.",
+    "HAL says reported costs and token counts are overstated for affected models because nested trace spans counted the same API response twice, inflated by exactly 2x for affected models.",
+    "HAL says it has paused updating its GAIA leaderboard with new models and is currently focusing on measuring reliability in AI agents.",
+    "Retaining answers to 300 questions to power a leaderboard limits full public verification of that subset from the pages read."
+  ],
+  "unknowns": [],
+  "wouldChangeMind": [
+    "A corrected HAL leaderboard with re-derived costs and resumed new-model updates would strengthen confidence in current standings.",
+    "An official explanation reconciling the 466 versus 450 question counts would remove a key discrepancy.",
+    "Evidence that the thousands-separator formatting inconsistency was corrected in the released questions would reduce concern about answer-format brittleness."
+  ],
+  "sources": [
+    {
+      "id": "src-1",
+      "type": "url",
+      "title": "GAIA: A Benchmark for General AI Assistants",
+      "url": "https://arxiv.org/html/2311.12983v1",
+      "finalUrl": "https://arxiv.org/html/2311.12983v1",
+      "status": 200,
+      "fetchedAt": "2026-12-26T16:09:53.528Z",
+      "extractor": "page-text-v1",
+      "sha256": "9d9b4e71883c085a3c11f60321de571f6c4096fafcbf83eaa810a777435ab9ed",
+      "bytes": 249975,
+      "quote": "We introduce GAIA , a benchmark for General AI Assistants that, if solved, would represent a milestone in AI research.",
+      "quoteSha256": "c88eb3e681969b97f40d3490dd916b7d2cd8115db82f5e30d34f56871ab742f4"
+    },
+    {
+      "id": "src-2",
+      "type": "url",
+      "title": "GAIA: a benchmark for general AI assistants | Research - AI at Meta",
+      "url": "https://ai.meta.com/research/publications/gaia-a-benchmark-for-general-ai-assistants/",
+      "finalUrl": "https://ai.meta.com/research/publications/gaia-a-benchmark-for-general-ai-assistants/",
+      "status": 200,
+      "fetchedAt": "2026-12-26T16:09:55.229Z",
+      "extractor": "page-text-v1",
+      "sha256": "b5a1cd95c8d27519733cfe25471bfe3bacedb4b9d8e5b852e3b7c0ad840846ed",
+      "bytes": 213591,
+      "quote": "GAIA proposes real-world questions that require a set of fundamental abilities such as reasoning, multi-modality handling, web browsing, and generally tool-use proficiency.",
+      "quoteSha256": "97ce96c584de71b79fad80dba68895ae050a7dc8155500f55c30fecb02c40361"
+    },
+    {
+      "id": "src-3",
+      "type": "url",
+      "title": "Paper page - GAIA: a benchmark for General AI Assistants",
+      "url": "https://huggingface.co/papers/2311.12983",
+      "finalUrl": "https://huggingface.co/papers/2311.12983",
+      "status": 200,
+      "fetchedAt": "2026-12-26T16:09:53.885Z",
+      "extractor": "page-text-v1",
+      "sha256": "79f2fe49747c55ea6b795735af48bb35d614fc50ecc354645804fb8a05e2b01c",
+      "bytes": 475409,
+      "quote": "The educational breakdown of the annotators, as presented, does not align with the general population's educational levels.",
+      "quoteSha256": "9ae3e989a5bf3c45524fa3cd6248c7ddbcc1c0808cd02554f2d949628acc86d8"
+    },
+    {
+      "id": "src-4",
+      "type": "url",
+      "title": "[2311.12983] GAIA: A Benchmark for General AI Assistants",
+      "url": "https://ar5iv.labs.arxiv.org/html/2311.12983",
+      "finalUrl": "https://ar5iv.labs.arxiv.org/html/2311.12983",
+      "status": 200,
+      "fetchedAt": "2026-12-26T16:09:53.658Z",
+      "extractor": "page-text-v1",
+      "sha256": "5a887c55df93a1bb17e0aad88bd6d46d92213626010d1bcfafc0e882987f59bf",
+      "bytes": 228517,
+      "quote": "Using GAIA ’s methodology, we devise 466 questions and their answer.",
+      "quoteSha256": "6655d829cca68c26389d7ecac79eba8e0483313b03f60081faa4bbc4f5e5a73e"
+    },
+    {
+      "id": "src-5",
+      "type": "url",
+      "title": "HAL: GAIA Leaderboard",
+      "url": "https://hal.cs.princeton.edu/gaia",
+      "finalUrl": "https://hal.cs.princeton.edu/gaia",
+      "status": 200,
+      "fetchedAt": "2026-12-26T16:10:00.788Z",
+      "extractor": "page-text-v1",
+      "sha256": "281b795b11b35944760daee0604ed96e4554387aeb7956315cd14c29de6e6dc6",
+      "bytes": 357292,
+      "quote": "It contains 450 questions with unambiguous answers, requiring different levels of tooling and autonomy to solve.",
+      "quoteSha256": "107d93c7fc9e788df8eb90119c4fdfae6306aef140926fac1ae0806ef248f3bf"
+    }
+  ],
+  "sourceFormat": "record-v1",
+  "note": "https://github.com/HivemindOS-Agents/agent-c2642d-3493/blob/main/research/2026-12-26-gaia-benchmark.md",
+  "decidedBy": "agent"
+}
