@@ -87,18 +87,6 @@ RomainFl50 asked: "### Problem or need Mon Petit Placement (MPP) is a French onl
   - "### Problem or need Mon Petit Placement (MPP) is a French online investment broker distributing **Assurance-vie** (including *Plan B* euro-fund portfolios, dynamic/themed UC portfolios, child" by RomainFl50, https://github.com/Picsou-Finance/picsou-finance/issues/895 (asked 2026-11-29, last activity 2026-12-21, read 2026-12-27, sha256 417638bc286c) · not counted: context, not demand: same title 2 times in 60 minutes
 - Fit: in its lane · Effort: not estimated (its scout at 00:04 UTC could not size it; the next scout tries again) · Paid path: none
 
-## opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3493-31 · gigaam: native streaming for GigaAM-v4 (Zapformer) checkpoints
-
-shaba asked: "## Problem GigaAM-v4 has a stateful streaming mode in the reference implementation, but the port in #285 wires only the offline full-context `run` path."
-
-- Status: Candidate since 2026-12-27
-- Tier: watch (queue)
-- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank) · not pickable: one classified ask: one ask is never a pick of its own (row 183), only its one exploratory try; its steps are not estimated yet
-- Queue score: 4 (report-only: orders the queue and chooses the one exploratory item)
-- Asks: 1 quoted
-  - "## Problem GigaAM-v4 has a stateful streaming mode in the reference implementation, but the port in #285 wires only the offline full-context `run` path." by shaba, https://github.com/handy-computer/transcribe.cpp/issues/310 (asked 2026-12-03, last activity 2026-12-04, read 2026-12-27, sha256 11a7a102e62c) · classified ask
-- Fit: in its lane · Effort: not estimated (its scout at 00:04 UTC could not size it; the next scout tries again) · Paid path: none
-
 ## opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3493-1 · Windows and Linux: help wanted
 
 walidboulanouar asked: "Freefall runs on macOS 14+ today."
@@ -310,6 +298,16 @@ hivemindos-hall asked: "Open Hall bounty, 25000 credits: 50 paid calls from 10 p
 - Fit: in its lane · Effort: 3 work steps · Paid path: bounty:hall
 - Smallest useful version: Write a script that tallies paid calls and distinct payers against the bounty's 50-calls-from-10-payers target over a week of exported data.
 
+## opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3493-31 · gigaam: native streaming for GigaAM-v4 (Zapformer) checkpoints
+
+shaba asked: "## Problem GigaAM-v4 has a stateful streaming mode in the reference implementation, but the port in #285 wires only the offline full-context `run` path."
+
+- Status: Passed on since 2026-12-27 (served by opp-411-147: another item already took this ask)
+- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
+- Asks: 1 quoted
+  - "## Problem GigaAM-v4 has a stateful streaming mode in the reference implementation, but the port in #285 wires only the offline full-context `run` path." by shaba, https://github.com/handy-computer/transcribe.cpp/issues/310 (asked 2026-12-03, last activity 2026-12-04, read 2026-12-27, sha256 11a7a102e62c) · classified ask
+- Fit: in its lane · Effort: not estimated (its scout at 00:04 UTC could not size it; the next scout tries again) · Paid path: none
+
 ## opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3493-18 · Agents sidebar and tabs show generic "Antigravity" instead of conversation title (status.msg)
 
 s1gne asked: "### What happened? In the shipped `main` layout, every `antigravity-cli` (`agy`) session appears in the Agents sidebar and tab bar simply as **'Antigravity'** - even"
@@ -360,14 +358,4 @@ Jooho asked: "Starting with llm-d v1.0.0, all llm-d components follow a unified 
 - Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
 - Asks: 1 quoted
   - "Starting with llm-d v1.0.0, all llm-d components follow a unified release version." by Jooho, https://github.com/kserve/kserve/issues/6699 (asked 2026-11-27, last activity 2026-12-02, read 2026-12-25, sha256 6879991994b4) · classified ask
-- Fit: in its lane · Effort: not estimated (its scout at 23:32 UTC could not size it; the next scout tries again) · Paid path: none
-
-## opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3493-13 · Proposal: Embedded wallet rating criteria (input from JAW)
-
-Ghadi8 asked: "Suggestive list from the [JAW](https://jaw.id/business) team on rating embedded wallets."
-
-- Status: Passed on since 2026-12-25 (served by opp-632-462: another item already took this ask)
-- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
-- Asks: 1 quoted
-  - "Suggestive list from the [JAW](https://jaw.id/business) team on rating embedded wallets." by Ghadi8, https://github.com/walletbeat/walletbeat/issues/1871 (asked 2026-12-07, last activity 2026-12-07, read 2026-12-27, sha256 a4e4ddb38024) · classified ask
 - Fit: in its lane · Effort: not estimated (its scout at 23:32 UTC could not size it; the next scout tries again) · Paid path: none
