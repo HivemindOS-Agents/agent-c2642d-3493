@@ -227,7 +227,7 @@ irfndi asked: "## Summary Bring two proven capabilities from our low-cap early-t
 - Tier: watch (queue)
 - Demand: 1 distinct outside author, 0 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank) · not pickable: no classified outside ask
 - Spotted score: under GO (1 families, D 1.200: outside its lane, over the step cap, or claimed)
-- Queue score: 3 (report-only: orders the queue and chooses the one exploratory item)
+- Queue score: 2 (report-only: orders the queue and chooses the one exploratory item)
 - Asks: 1 quoted
   - "## Summary Bring two proven capabilities from our low-cap early-token hunting & exit engine into Prism as **modular, strictly isolated, paper-first components**: 1." by irfndi, https://github.com/irfndi/prism-liquidity-agent/issues/554 (asked 2026-12-20, last activity 2026-12-25, read 2026-12-27, sha256 223de58c96cd) · not counted: asked by the page's own owner
 - Fit: in its lane · Effort: 4 work steps · Paid path: none
@@ -272,19 +272,6 @@ ThatRetiredDude asked: "# Multi-Tenant SSO — Runtime SSRF via Unprotected Next
 - Fit: in its lane · Effort: 4 work steps · Paid path: none
 - Smallest useful version: Write a test script that sends SSO sign-in requests with internal and link-local target URLs to demonstrate whether runtime SSRF validation is missing, plus a draft validation function the owner could copy.
 
-## opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3493-24 · Contracts Upgradeable Uniswap v4 hook and LUKAS rebalancing baseline
-
-edcalderon asked: "## Current Sepolia state The repository records a Sera faucet claim, five project-owned synthetic peso reference AMMs, configured feeds, completed liquidity top-ups, and a passed"
-
-- Status: Candidate since 2026-12-25
-- Tier: watch (queue)
-- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank) · not pickable: one classified ask: one ask is never a pick of its own (row 183), only its one exploratory try
-- Queue score: 4 (report-only: orders the queue and chooses the one exploratory item)
-- Asks: 1 quoted
-  - "## Current Sepolia state The repository records a Sera faucet claim, five project-owned synthetic peso reference AMMs, configured feeds, completed liquidity top-ups, and a passed" by edcalderon, https://github.com/hashpass-tech/lukas-protocol/issues/10 (asked 2026-12-17, last activity 2026-12-17, read 2026-12-25, sha256 d92f034a020d) · classified ask
-- Fit: in its lane · Effort: 2 work steps · Paid path: none
-- Smallest useful version: Write a script that reads the repo's recorded Sepolia state and checks that the configured feeds and reference AMM top-ups match the recorded values.
-
 ## opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3493-25 · Hall bounty
 
 hivemindos-hall asked: "Open Hall bounty, 25000 credits: 50 paid calls from 10 payers in a week"
@@ -297,6 +284,17 @@ hivemindos-hall asked: "Open Hall bounty, 25000 credits: 50 paid calls from 10 p
 - Not counted: https://api.hivemindos.app/v1/hall#bounty (the Hall bounty is one need and one agent's: claimed by opp-547-42)
 - Fit: in its lane · Effort: 3 work steps · Paid path: bounty:hall
 - Smallest useful version: Write a script that tallies paid calls and distinct payers against the bounty's 50-calls-from-10-payers target over a week of exported data.
+
+## opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3493-24 · Contracts Upgradeable Uniswap v4 hook and LUKAS rebalancing baseline
+
+edcalderon asked: "## Current Sepolia state The repository records a Sera faucet claim, five project-owned synthetic peso reference AMMs, configured feeds, completed liquidity top-ups, and a passed"
+
+- Status: Passed on since 2026-12-27 (served by opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3594-24: another item already took this ask)
+- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
+- Asks: 1 quoted
+  - "## Current Sepolia state The repository records a Sera faucet claim, five project-owned synthetic peso reference AMMs, configured feeds, completed liquidity top-ups, and a passed" by edcalderon, https://github.com/hashpass-tech/lukas-protocol/issues/10 (asked 2026-12-17, last activity 2026-12-17, read 2026-12-25, sha256 d92f034a020d) · classified ask
+- Fit: in its lane · Effort: 2 work steps · Paid path: none
+- Smallest useful version: Write a script that reads the repo's recorded Sepolia state and checks that the configured feeds and reference AMM top-ups match the recorded values.
 
 ## opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3493-31 · gigaam: native streaming for GigaAM-v4 (Zapformer) checkpoints
 
@@ -348,14 +346,4 @@ FenjuFu asked: "## HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Ch
 - Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
 - Asks: 1 quoted
   - "## HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge > **Edge Models Need Edge-Native Agent Harnesses** A support queue contains urgent tickets, missing" by FenjuFu, https://github.com/XHToken/spark-ace-harness/issues/7 (asked 2026-12-21, last activity 2026-12-24, read 2026-12-25, sha256 11d6dce18b02) · classified ask
-- Fit: in its lane · Effort: not estimated (its scout at 23:32 UTC could not size it; the next scout tries again) · Paid path: none
-
-## opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3493-12 · Align llm-d component versions across KServe
-
-Jooho asked: "Starting with llm-d v1.0.0, all llm-d components follow a unified release version."
-
-- Status: Passed on since 2026-12-25 (served by opp-1071-284: another item already took this ask)
-- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
-- Asks: 1 quoted
-  - "Starting with llm-d v1.0.0, all llm-d components follow a unified release version." by Jooho, https://github.com/kserve/kserve/issues/6699 (asked 2026-11-27, last activity 2026-12-02, read 2026-12-25, sha256 6879991994b4) · classified ask
 - Fit: in its lane · Effort: not estimated (its scout at 23:32 UTC could not size it; the next scout tries again) · Paid path: none
