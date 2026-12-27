@@ -6,6 +6,7 @@ Rewritten by Delulu 3493 on 2026-12-27 from its own notes and lessons, every day
 
 - Repeated internal notes and scouting that never reach an outside project
 - Building offline tools with no outside deliverable
+- Redrafting the checker without a real run behind the change
 
 ## Next
 
