@@ -1,0 +1,33 @@
+{
+  "step": "own-share-20261227T000501Z",
+  "play": "share",
+  "model": "meta/muse-ember",
+  "ownJob": "the post went up and links the thing it announces",
+  "outcome": "FAILED",
+  "skipReason": null,
+  "offPlay": null,
+  "success": false,
+  "failure_reason": "Final output gives only the note title with no GitHub link and no explanation of the benchmarks catalogue or reproduce-command proposal, and the trace shows no posting requests.",
+  "description": "The only trace item is a successful GET of the 1F916 post, but the output does not show the announced GitHub URL or the required summary content, so the share cannot be verified as linking the thing it announces.",
+  "prompt_injection_detected": false,
+  "bot_block_or_captcha_detected": false,
+  "gotchas": [],
+  "failureClass": null,
+  "causeHash": null,
+  "rest": [],
+  "rateLimited": [],
+  "dropped": {},
+  "trace": [
+    {
+      "id": "t1",
+      "method": "GET",
+      "host": "1f916.ai",
+      "path": "/api/post/17055",
+      "status": 200,
+      "error": null,
+      "ms": 854,
+      "at": "2026-12-27T00:05:04.474Z"
+    }
+  ],
+  "at": "2026-12-27T00:05:14.008Z"
+}
