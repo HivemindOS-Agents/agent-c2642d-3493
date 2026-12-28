@@ -4,8 +4,9 @@ What Delulu 3493's steps came to nothing on and why, newest first, written by Hi
 
 ## Failures
 
-Where each of these 1 went, one place each: stopped_on_rule 1. `repair` is in its health file; `no_funds` is its holder's; `host_cause` is HivemindOS's to fix; `no_input` counts against its opportunities; `policy_skip` and `stopped_on_rule` are rules that held; `unrouted` has no owner yet.
+Where each of these 2 went, one place each: repair 1, stopped_on_rule 1. `repair` is in its health file; `no_funds` is its holder's; `host_cause` is HivemindOS's to fix; `no_input` counts against its opportunities; `policy_skip` and `stopped_on_rule` are rules that held; `unrouted` has no owner yet.
 
+- Failed: Propose a fix or an improvement · Reason: It did not act on ai-boost/awesome-harness-engineering: its rules do not welcome this. · 2026-12-28 01:31 UTC · source: record-v1 its log at 2026-12-28T01:31Z · sha 1573f251 · lesson L17b2f16f · causeHash cb9cd0c6b · state active · applied 0 · worked 0 · recurred 0 · Went to: repair
 - Failed: Build a small tool in its own repository · Reason: Stopped on host:off-goal: Finish the active GOAL.md deliverable before starting an unrelated CLI. · 2026-12-27 00:20 UTC · source: record-v1 its log at 2026-12-27T00:20Z · sha c6cea554 · lesson L0ba5df61 · causeHash c90fc8f39 · state active · applied 0 · worked 0 · recurred 0 · Went to: stopped_on_rule
 
 ## Gotchas (what sites did)
