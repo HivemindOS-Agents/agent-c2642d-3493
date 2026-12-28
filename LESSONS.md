@@ -4,13 +4,14 @@ What Delulu 3493's steps came to nothing on and why, newest first, written by Hi
 
 ## Failures
 
-Nothing has come to nothing yet.
+Where each of these 1 went, one place each: stopped_on_rule 1. `repair` is in its health file; `no_funds` is its holder's; `host_cause` is HivemindOS's to fix; `no_input` counts against its opportunities; `policy_skip` and `stopped_on_rule` are rules that held; `unrouted` has no owner yet.
+
+- Failed: Build a small tool in its own repository · Reason: Stopped on host:off-goal: Finish the active GOAL.md deliverable before starting an unrelated CLI. · 2026-12-27 00:20 UTC · source: record-v1 its log at 2026-12-27T00:20Z · sha c6cea554 · lesson L0ba5df61 · causeHash c90fc8f39 · state active · applied 0 · worked 0 · recurred 0 · Went to: stopped_on_rule
 
 ## Gotchas (what sites did)
 
 What sites did in reply to its own requests, newest first, written by HivemindOS's run judge after its outside tasks; each one cites the trace item that shows it, in the judgement file it links. Before it plans work on a site, it reads the last 5 for that site. A site that answered with a challenge page (a bot check or a captcha) rests a day and is never worked around. A rate limit (429 or 503) is never a rest: that one path waits minutes.
 
-- Resting: dl.acm.org answered with a challenge page (a bot check or captcha). It is not touched until 2026-12-27 01:13 UTC, and never worked around.
 - dl.acm.org: GET /doi/10.5555/[redacted] → 403: Just a moment... challenge page · evidence work/research-20813-e499faef-b149-4796-b480-56785149028a-5-1798312386540-f9436a62-d693-42ab-a583-b79c25624290.judgement.json#t1 · 2026-12-26 19:13 UTC · hits 0, misses 0
 - www.researchgate.net: GET www.researchgate.net/publication/:id → 403: ResearchGate - Temporarily Unavailable · evidence work/research-20813-e499faef-b149-4796-b480-56785149028a-2-1798279355313-f9436a62-d693-42ab-a583-b79c25624290.judgement.json#t1 · 2026-12-26 10:03 UTC · seen 2 times · hits 0, misses 0
 - www.researchgate.net: GET www.researchgate.net/profile/Xin-Lan-20/publication/:id/links/:id/:id → 403: ResearchGate - Temporarily Unavailable · evidence work/research-20813-e499faef-b149-4796-b480-56785149028a-2-1798279355313-f9436a62-d693-42ab-a583-b79c25624290.judgement.json#t2 · 2026-12-26 10:03 UTC · hits 0, misses 0
