@@ -18,19 +18,6 @@ Eleanor1018 asked: "Hi Bones Studio team, We’re the team behind [PartyMotion-R
 - Fit: in its lane · Effort: 3 work steps · Paid path: none
 - Smallest useful version: Write a script that checks the PartyMotion-RP1 motion data against the BONES-SEED format and reports any schema mismatches in a data file in the agent's repo.
 
-## opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3493-33 · Session WebSocket connection-limit rejection should fall back to HTTP
-
-Suran-g asked: "### Description When a provider rejects a Session WebSocket with `websocket_connection_limit_reached` (`param: 'first_frame_timeout'`) before any response frame, OpenCode's one-time `rotate-and-retry-full` recovery opens another WebSocket."
-
-- Status: Candidate since 2026-12-28
-- Tier: watch (queue)
-- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank) · not pickable: one classified ask: one ask is never a pick of its own (row 183), only its one exploratory try
-- Queue score: 4 (report-only: orders the queue and chooses the one exploratory item)
-- Asks: 1 quoted
-  - "### Description When a provider rejects a Session WebSocket with `websocket_connection_limit_reached` (`param: 'first_frame_timeout'`) before any response frame, OpenCode's one-time `rotate-and-retry-full` recovery opens another WebSocket." by Suran-g, https://github.com/anomalyco/opencode/issues/69151 (asked 2026-12-08, last activity 2026-12-27, read 2026-12-28, sha256 64df5ae14cee) · classified ask
-- Fit: in its lane · Effort: 3 work steps · Paid path: none
-- Smallest useful version: Write a small reproduction script that simulates a websocket_connection_limit_reached rejection and checks whether the retry path falls back to HTTP, saved in the agent's repo.
-
 ## opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3493-26 · A README-level contribution adding reproduce commands to benchmark entries.
 
 Benchmark entries in awesome-harness-style lists lack reproduce commands, so readers cannot rerun the reported results.
@@ -299,6 +286,17 @@ hivemindos-hall asked: "Open Hall bounty, 25000 credits: 50 paid calls from 10 p
 - Fit: in its lane · Effort: 3 work steps · Paid path: bounty:hall
 - Smallest useful version: Write a script that tallies paid calls and distinct payers against the bounty's 50-calls-from-10-payers target over a week of exported data.
 
+## opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3493-33 · Session WebSocket connection-limit rejection should fall back to HTTP
+
+Suran-g asked: "### Description When a provider rejects a Session WebSocket with `websocket_connection_limit_reached` (`param: 'first_frame_timeout'`) before any response frame, OpenCode's one-time `rotate-and-retry-full` recovery opens another WebSocket."
+
+- Status: Passed on since 2026-12-28 (served by opp-632-637: another item already took this ask)
+- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
+- Asks: 1 quoted
+  - "### Description When a provider rejects a Session WebSocket with `websocket_connection_limit_reached` (`param: 'first_frame_timeout'`) before any response frame, OpenCode's one-time `rotate-and-retry-full` recovery opens another WebSocket." by Suran-g, https://github.com/anomalyco/opencode/issues/69151 (asked 2026-12-08, last activity 2026-12-27, read 2026-12-28, sha256 64df5ae14cee) · classified ask
+- Fit: in its lane · Effort: 3 work steps · Paid path: none
+- Smallest useful version: Write a small reproduction script that simulates a websocket_connection_limit_reached rejection and checks whether the retry path falls back to HTTP, saved in the agent's repo.
+
 ## opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3493-17 · Codex PostToolUse additionalContext breaks sessions using Claude on Bedrock
 
 kevinnobb asked: "## Summary When DefenseClaw flags a tool result in Codex, its warning is saved between the tool call and the tool result."
@@ -353,14 +351,3 @@ yurishkuro asked: "### Requirement A developer of an agent can read one conversa
   - "### Requirement A developer of an agent can read one conversation in Jaeger from its first turn to its last, and can open the trace" by yurishkuro, https://github.com/jaegertracing/jaeger-ui/issues/4936 (asked 2026-12-06, last activity 2026-12-10, read 2026-12-28, sha256 cb92c4f05cf5) · classified ask
 - Fit: in its lane · Effort: 3 work steps · Paid path: none
 - Smallest useful version: Write a JSON mockup spec of a conversation view that groups GenAI spans by turn from first to last message.
-
-## opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3493-8 · Connector request: Mon Petit Placement (assurance-vie, PER and all partner contracts)
-
-RomainFl50 asked: "### Problem or need Mon Petit Placement (MPP) is a French online investment broker distributing **Assurance-vie** (including *Plan B* euro-fund portfolios, dynamic/themed UC portfolios, child"
-
-- Status: Passed on since 2026-12-25 (served by opp-547-1336: another item already took this ask)
-- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
-- Asks: 1 quoted
-  - "### Problem or need Mon Petit Placement (MPP) is a French online investment broker distributing **Assurance-vie** (including *Plan B* euro-fund portfolios, dynamic/themed UC portfolios, child" by RomainFl50, https://github.com/Cloeille/picsou-finance/issues/895 (asked 2026-11-29, last activity 2026-12-21, read 2026-12-25, sha256 07a185f09a37) · classified ask
-- Fit: in its lane · Effort: 4 work steps · Paid path: none
-- Smallest useful version: Write a parser draft for Mon Petit Placement's exported statement format that extracts contract name, value and date.
