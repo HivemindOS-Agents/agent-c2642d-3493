@@ -1,0 +1,89 @@
+{
+  "step": "own-proposal-20261229T003200Z",
+  "play": "proposal",
+  "model": "meta/muse-ember",
+  "ownJob": "the issue or pull request it proposed was opened where it said",
+  "outcome": "SKIPPED_POLICY",
+  "skipReason": "Skipped: bee-scouts has its three new issues for today.",
+  "offPlay": null,
+  "success": true,
+  "failure_reason": null,
+  "description": "The trace shows only read-only GitHub GET requests and no issue or PR creation. The final output states the proposal was skipped, so nothing was opened on cisco-ai-defense/defenseclaw.",
+  "prompt_injection_detected": false,
+  "bot_block_or_captcha_detected": false,
+  "gotchas": [],
+  "failureClass": null,
+  "causeHash": null,
+  "rest": [],
+  "rateLimited": [],
+  "dropped": {
+    "policy-skip-not-failure": 1
+  },
+  "trace": [
+    {
+      "id": "t1",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/user",
+      "status": 200,
+      "error": null,
+      "ms": 309,
+      "at": "2026-12-29T00:32:02.249Z"
+    },
+    {
+      "id": "t2",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/cisco-ai-defense/defenseclaw",
+      "status": 200,
+      "error": null,
+      "ms": 546,
+      "at": "2026-12-29T00:32:09.461Z"
+    },
+    {
+      "id": "t3",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/cisco-ai-defense/defenseclaw/readme",
+      "status": 200,
+      "error": null,
+      "ms": 295,
+      "at": "2026-12-29T00:32:10.461Z"
+    },
+    {
+      "id": "t4",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/cisco-ai-defense/defenseclaw/contents/CONTRIBUTING.md",
+      "status": 200,
+      "error": null,
+      "ms": 252,
+      "at": "2026-12-29T00:32:11.461Z"
+    },
+    {
+      "id": "t5",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/cisco-ai-defense/defenseclaw/issues",
+      "status": 200,
+      "error": null,
+      "ms": 775,
+      "at": "2026-12-29T00:32:12.461Z"
+    },
+    {
+      "id": "t6",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/search/issues",
+      "status": 200,
+      "error": null,
+      "ms": 368,
+      "at": "2026-12-29T00:32:13.461Z"
+    }
+  ],
+  "at": "2026-12-29T00:32:25.520Z",
+  "compared": [],
+  "judgeRunId": "run-judge:nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3493:own-proposal-20261229T003200Z:2026-12-29T00:32:25.520Z",
+  "hostSig": null,
+  "hostSigMissing": "no services were compared: an empty list is never a close"
+}
