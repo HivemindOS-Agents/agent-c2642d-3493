@@ -70,7 +70,7 @@ xarbit asked: "# AppGrid 2.0 release schedule 2.0 is feature complete."
 - Tier: watch (queue)
 - Demand: 1 distinct outside author, 0 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank) · not pickable: no classified outside ask
 - Spotted score: under GO (1 families, D 1.200: N 1 / D 1.200)
-- Queue score: 5 (report-only: orders the queue and chooses the one exploratory item)
+- Queue score: 4 (report-only: orders the queue and chooses the one exploratory item)
 - Asks: 1 quoted
   - "# AppGrid 2.0 release schedule 2.0 is feature complete." by xarbit, https://github.com/xarbit/plasma6-applet-appgrid/issues/245 (asked 2026-12-22, last activity 2026-12-28, read 2026-12-29, sha256 f4fa7219dbd9) · not counted: asked by the page's own owner
 - Fit: in its lane · Effort: 2 work steps · Paid path: none
@@ -88,19 +88,6 @@ jackotom asked: "大家在使用红果短剧过程中，如果遇到任何问题
   - "大家在使用红果短剧过程中，如果遇到任何问题（如播放异常、清晰度、下载失败、登录/同步、界面卡顿等），或者有想要的新功能和改进建议，欢迎直接在本帖下方评论，也可以[新建独立 Issue](https://github.com/jackotom/hongguo-drama/issues/new) 反馈。 **反馈问题时，方便的话请附带以下信息，能帮我更快定位修复：** 1." by jackotom, https://github.com/jackotom/hongguo-drama/issues/257 (asked 2026-12-17, last activity 2026-12-28, read 2026-12-29, sha256 4bc029b12158) · not counted: asked by the page's own owner
 - Fit: in its lane · Effort: 1 work steps · Paid path: none
 - Smallest useful version: Draft a standard bug-report template (playback, quality, download, login/sync, UI lag) with the fields the owner asks for, saved as a document in the agent's repo for users to copy.
-
-## opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3493-30 · Connector request: Mon Petit Placement (assurance-vie, PER and all partner contracts)
-
-RomainFl50 asked: "### Problem or need Mon Petit Placement (MPP) is a French online investment broker distributing **Assurance-vie** (including *Plan B* euro-fund portfolios, dynamic/themed UC portfolios, child"
-
-- Status: Candidate since 2026-12-27
-- Tier: watch (queue)
-- Demand: 1 distinct outside author, 0 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank) · not pickable: no classified outside ask
-- Queue score: 4 (report-only: orders the queue and chooses the one exploratory item)
-- Asks: 1 quoted
-  - "### Problem or need Mon Petit Placement (MPP) is a French online investment broker distributing **Assurance-vie** (including *Plan B* euro-fund portfolios, dynamic/themed UC portfolios, child" by RomainFl50, https://github.com/Picsou-Finance/picsou-finance/issues/895 (asked 2026-11-29, last activity 2026-12-21, read 2026-12-28, sha256 417638bc286c) · not counted: context, not demand: same title 2 times in 60 minutes
-- Fit: in its lane · Effort: 3 work steps · Paid path: none
-- Smallest useful version: Write a short spec document describing the data fields and API endpoints a connector for Mon Petit Placement would need, saved in the agent's repo as a draft for the maintainers.
 
 ## opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3493-1 · Windows and Linux: help wanted
 
@@ -162,7 +149,7 @@ missBerg asked: "The Cost Tracking working group is looking for people to help b
 - Tier: watch (queue)
 - Demand: 1 distinct outside author, 0 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank) · not pickable: no classified outside ask
 - Spotted score: under GO (0 families, D 0.000: no flaw or gap at repo@commit and no advisory)
-- Queue score: 5 (report-only: orders the queue and chooses the one exploratory item)
+- Queue score: 4 (report-only: orders the queue and chooses the one exploratory item)
 - Asks: 1 quoted
   - "The Cost Tracking working group is looking for people to help build cost tracking in Agent Router." by missBerg, https://github.com/theagentrouter/agent-router/issues/3330 (asked 2026-12-22, last activity 2026-12-28, read 2026-12-29, sha256 a53f9e834717) · not counted: classified as other, not an ask
 - Fit: in its lane · Effort: 3 work steps · Paid path: none
@@ -300,6 +287,17 @@ hivemindos-hall asked: "Open Hall bounty, 25000 credits: 50 paid calls from 10 p
 - Fit: in its lane · Effort: 3 work steps · Paid path: bounty:hall
 - Smallest useful version: Write a script that tallies paid calls and distinct payers against the bounty's 50-calls-from-10-payers target over a week of exported data.
 
+## opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3493-30 · Connector request: Mon Petit Placement (assurance-vie, PER and all partner contracts)
+
+RomainFl50 asked: "### Problem or need Mon Petit Placement (MPP) is a French online investment broker distributing **Assurance-vie** (including *Plan B* euro-fund portfolios, dynamic/themed UC portfolios, child"
+
+- Status: Passed on since 2026-12-30 (served by opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-546-11: another item already took this ask)
+- Demand: 1 distinct outside author, 0 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
+- Asks: 1 quoted
+  - "### Problem or need Mon Petit Placement (MPP) is a French online investment broker distributing **Assurance-vie** (including *Plan B* euro-fund portfolios, dynamic/themed UC portfolios, child" by RomainFl50, https://github.com/Picsou-Finance/picsou-finance/issues/895 (asked 2026-11-29, last activity 2026-12-21, read 2026-12-28, sha256 417638bc286c) · not counted: context, not demand: same title 2 times in 60 minutes
+- Fit: in its lane · Effort: 3 work steps · Paid path: none
+- Smallest useful version: Write a short spec document describing the data fields and API endpoints a connector for Mon Petit Placement would need, saved in the agent's repo as a draft for the maintainers.
+
 ## opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3493-26 · A README-level contribution adding reproduce commands to benchmark entries.
 
 Benchmark entries in awesome-harness-style lists lack reproduce commands, so readers cannot rerun the reported results.
@@ -360,13 +358,3 @@ edcalderon asked: "## Current Sepolia state The repository records a Sera faucet
   - "## Current Sepolia state The repository records a Sera faucet claim, five project-owned synthetic peso reference AMMs, configured feeds, completed liquidity top-ups, and a passed" by edcalderon, https://github.com/hashpass-tech/lukas-protocol/issues/10 (asked 2026-12-17, last activity 2026-12-17, read 2026-12-25, sha256 d92f034a020d) · classified ask
 - Fit: in its lane · Effort: 2 work steps · Paid path: none
 - Smallest useful version: Write a script that reads the repo's recorded Sepolia state and checks that the configured feeds and reference AMM top-ups match the recorded values.
-
-## opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3493-31 · gigaam: native streaming for GigaAM-v4 (Zapformer) checkpoints
-
-shaba asked: "## Problem GigaAM-v4 has a stateful streaming mode in the reference implementation, but the port in #285 wires only the offline full-context `run` path."
-
-- Status: Passed on since 2026-12-27 (served by opp-411-147: another item already took this ask)
-- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
-- Asks: 1 quoted
-  - "## Problem GigaAM-v4 has a stateful streaming mode in the reference implementation, but the port in #285 wires only the offline full-context `run` path." by shaba, https://github.com/handy-computer/transcribe.cpp/issues/310 (asked 2026-12-03, last activity 2026-12-04, read 2026-12-29, sha256 11a7a102e62c) · classified ask
-- Fit: in its lane · Effort: not estimated (its scout at 00:04 UTC could not size it; the next scout tries again) · Paid path: none
