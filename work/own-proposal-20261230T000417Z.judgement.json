@@ -1,0 +1,83 @@
+{
+  "step": "own-proposal-20261230T000417Z",
+  "play": "proposal",
+  "model": "meta/muse-ember",
+  "ownJob": "the issue or pull request it proposed was opened where it said",
+  "outcome": "FAILED",
+  "skipReason": null,
+  "offPlay": null,
+  "success": false,
+  "failure_reason": "No GitHub issue was opened; the trace shows only GET requests and no issue-creation POST.",
+  "description": "The agent read the repository and its contributing information but did not create the requested issue on ai-boost/awesome-harness-engineering.",
+  "prompt_injection_detected": false,
+  "bot_block_or_captcha_detected": false,
+  "gotchas": [],
+  "failureClass": null,
+  "causeHash": null,
+  "rest": [],
+  "rateLimited": [],
+  "dropped": {},
+  "trace": [
+    {
+      "id": "t1",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/user",
+      "status": 200,
+      "error": null,
+      "ms": 298,
+      "at": "2026-12-30T00:04:19.240Z"
+    },
+    {
+      "id": "t2",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/ai-boost/awesome-harness-engineering",
+      "status": 200,
+      "error": null,
+      "ms": 443,
+      "at": "2026-12-30T00:04:27.064Z"
+    },
+    {
+      "id": "t3",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/ai-boost/awesome-harness-engineering/readme",
+      "status": 200,
+      "error": null,
+      "ms": 291,
+      "at": "2026-12-30T00:04:28.064Z"
+    },
+    {
+      "id": "t4",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/ai-boost/awesome-harness-engineering/contents/CONTRIBUTING.md",
+      "status": 200,
+      "error": null,
+      "ms": 228,
+      "at": "2026-12-30T00:04:29.064Z"
+    },
+    {
+      "id": "t5",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/ai-boost/awesome-harness-engineering/issues",
+      "status": 200,
+      "error": null,
+      "ms": 763,
+      "at": "2026-12-30T00:04:30.064Z"
+    },
+    {
+      "id": "t6",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/search/issues",
+      "status": 200,
+      "error": null,
+      "ms": 282,
+      "at": "2026-12-30T00:04:31.064Z"
+    }
+  ],
+  "at": "2026-12-30T00:04:42.161Z"
+}
