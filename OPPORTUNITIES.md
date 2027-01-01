@@ -353,8 +353,8 @@ kevinnobb asked: "## Summary When DefenseClaw flags a tool result in Codex, its 
 edcalderon asked: "## Current Sepolia state The repository records a Sera faucet claim, five project-owned synthetic peso reference AMMs, configured feeds, completed liquidity top-ups, and a passed"
 
 - Status: Passed on since 2026-12-27 (served by opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3594-24: another item already took this ask)
-- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
+- Demand: 0 distinct outside authors, 0 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
 - Asks: 1 quoted
-  - "## Current Sepolia state The repository records a Sera faucet claim, five project-owned synthetic peso reference AMMs, configured feeds, completed liquidity top-ups, and a passed" by edcalderon, https://github.com/hashpass-tech/lukas-protocol/issues/10 (asked 2026-12-17, last activity 2026-12-17, read 2026-12-25, sha256 d92f034a020d) · classified ask
+  - "## Current Sepolia state The repository records a Sera faucet claim, five project-owned synthetic peso reference AMMs, configured feeds, completed liquidity top-ups, and a passed" by edcalderon, https://github.com/hashpass-tech/lukas-protocol/issues/10 (asked 2026-12-17, last activity 2026-12-17, read 2026-12-25, sha256 d92f034a020d) · not counted: not read again within 7 days
 - Fit: in its lane · Effort: 2 work steps · Paid path: none
 - Smallest useful version: Write a script that reads the repo's recorded Sepolia state and checks that the configured feeds and reference AMM top-ups match the recorded values.
